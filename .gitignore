@@ -1,0 +1,12 @@
+assets/
+media/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.mov
+*.webm
+*.stl
+*.bin
+*.zip
