@@ -339,14 +339,9 @@ document.querySelector('#reset-specs').addEventListener('click',()=>{
 renderSpecs();
 
 document.querySelector('#download-specs').addEventListener('click',()=>{
-  const csvCell=value=>`"${String(value??'').replaceAll('"','""')}"`;
-  const lines=[['제품','분류','항목','사양','조건 및 참고']];
-  specificationGroups.forEach(group=>group.rows.forEach(row=>lines.push(['Ocean X',group.title,row[0],row[1],row[2]??''])));
-  const csv='\uFEFF'+lines.map(row=>row.map(csvCell).join(',')).join('\r\n');
-  const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
-  const link=el('a');link.href=url;link.download='OceanX_제품사양_20261126.csv';document.body.append(link);link.click();link.remove();
-  setTimeout(()=>URL.revokeObjectURL(url),1000);
-  showToast('전체 사양표 CSV 저장');
+  const link=el('a');link.href='OceanX_BOM.xlsx';link.download='OceanX_BOM.xlsx';
+  document.body.append(link);link.click();link.remove();
+  showToast('BOM 엑셀 파일 다운로드');
 });
 let toastTimer;
 function showToast(text){const node=document.querySelector('#toast');node.textContent=text;node.classList.add('visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>node.classList.remove('visible'),3500);}

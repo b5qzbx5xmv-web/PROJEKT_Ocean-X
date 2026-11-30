@@ -8,5 +8,6 @@ https://b5qzbx5xmv-web.github.io/PROJEKT_Ocean-X/
 화면의 이미지는 별도 웹 호스팅에서 표시.
 
 배포: GitHub Pages, main / (root).
-수정 대상: index.html, app.js, styles.css, OceanX-specifications.csv.
+수정 대상: index.html, app.js, styles.css, OceanX_BOM.xlsx.
+BOM 다운로드 버튼은 OceanX_BOM.xlsx 원본 파일 제공.
 이미지·영상 파일은 이 공개 저장소에 커밋하지 않음.
